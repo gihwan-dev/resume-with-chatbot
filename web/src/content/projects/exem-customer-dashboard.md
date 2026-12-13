@@ -1,16 +1,12 @@
 ---
 companyId: "exem"
-title: "인스턴스 통합 모니터링 대시보드 개발"
+title: "MaxGauge Dashboard: 통합 인스턴스 모니터링 대시보드"
 techStack: ["React", "TypeScript", "TanStack Table", "TanStack Query", "React Grid Layout", "Zustand", "Vite", "Playwright"]
 dateStart: 2025-01-01
-priority: 1
-summary: "300대 인스턴스를 실시간 폴링하는 대시보드에서 드래그 30틱 기준 위젯 누적 리렌더를 150회에서 5회로 줄였습니다. 카드형 다중 뷰 흐름을 고밀도 그리드 허브로 재구성해 한 화면 비교와 즉시 RTM/PA 이동 흐름을 확보했습니다."
+priority: 3
+summary: "여러 DB 인스턴스의 상태와 알람을 한 화면에서 확인하는 제품입니다. 별도 기획자와 디자이너 없이 고객 요구사항을 받아 기획·디자인·개발을 맡았고, 고객사별로 갈라진 구현을 공통 제품으로 정리하며 Vue에서 React와 TypeScript로 전환했습니다. 현재 고객사에서 운영 중입니다."
 accomplishments:
-  - "`useBufferedSnapshot`으로 인터랙션 중 라이브 스냅샷을 고정하고, `useFrozenLayout`과 `startTransition`으로 레이아웃·갱신 우선순위를 분리해 드래그 30틱 기준 위젯 누적 리렌더를 150회에서 5회로 줄였습니다."
-  - "`restart/start/stop` 인터페이스의 PollingManager로 화면별 타이머를 묶어 선언적으로 폴링 주기를 제어하도록 일원화했습니다."
-  - "서로 영향을 주는 필터·조회 상태와 반복되던 저장/복원 로직을 중앙 저장소와 버전 기반 마이그레이션으로 정리해 수정 범위를 국소화했습니다."
-  - "API 전면 교체 시점에 Vue 연장 대신 React와 사내 디자인 시스템 기반으로 재구축해 구조 부채 누적을 줄였습니다."
-  - "위젯 빌더를 line/area/bar/stackedBar/lineBar/scatter/pie/scoreboard/table/text/image 11개 시각화 플러그인과 공통 step/schema 흐름으로 재구성해 대상 인스턴스 선택, 메트릭 입력, 시각화 전환의 확장 지점을 코드화했습니다."
-  - "SQL·Object·Session 상세 화면을 `PageLayout` detail 타입과 `DetailShell` 헤더 흐름으로 재구성해 앵커 탭, 접힘 사이드바, 상세 식별자 표시를 공통 레이아웃 계약으로 묶었습니다."
-  - "Feature Flag 기반으로 대시보드 변경을 고객사별로 격리해 배포 영향 범위를 제어했습니다."
+  - "고객사마다 별도 브랜치에서 기능을 개발해 공통 버그 수정을 브랜치마다 옮기던 구조를, 고객 요청을 공통 제품 기능으로 넣고 고객사별 설정으로 켜고 끄는 구조로 바꿔 수정 전파 작업을 없앴습니다."
+  - "혼자 화면을 만들며 작업마다 스타일과 테마가 달라지던 문제를 사내 React 디자인 시스템의 컴포넌트·디자인 토큰·테마 적용으로 정리했습니다. 공통 컴포넌트 조합으로 개발이 빨라졌고, 새 기능에도 같은 디자인 기준을 적용할 수 있게 됐습니다."
+  - "TypeScript와 사용자 조작 기반 테스트를 도입해, 화면 구조나 데이터 처리 코드를 바꿀 때 타입 오류와 기능 회귀를 배포 전에 확인하도록 했습니다."
 ---

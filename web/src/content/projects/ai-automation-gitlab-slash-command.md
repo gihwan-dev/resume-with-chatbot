@@ -5,7 +5,7 @@ techStack: ["LangGraph.js", "Deep Agents SDK", "Fastify", "Piscina", "PostgreSQL
 dateStart: 2024-11-01
 priority: 1
 variants: ["ai-agent"]
-summary: "팀 10명이 실제 업무에 사용 중인 GitLab AI 자동화 플랫폼입니다. 기존에는 로컬에서 AI를 쓰고 결과를 복붙하는 단절된 흐름이었다면, 이제 GitLab MR 커멘트에서 @autobot을 멘션하는 것만으로 코드 리뷰·QA·문서화를 처리하고 코드 수정까지 바로 적용할 수 있어 리뷰 사이클이 크게 단축됐습니다."
+summary: "MR 스레드에서 AI를 호출하는 GitLab AI 자동화 실험 프로젝트입니다. 로컬에서 AI를 쓰고 결과를 옮겨 붙이던 흐름 대신, MR 커멘트에서 @autobot을 멘션해 코드 리뷰·QA·문서화를 요청하고 답변과 수정 결과를 같은 스레드에서 검토할 수 있게 했습니다."
 accomplishments:
   - "LangGraph durable execution과 PostgreSQL 체크포인트를 적용해, 에이전트가 사람 승인 대기나 서버 중단 후에도 상태를 보존하고 재개할 수 있는 구조를 구축했습니다."
   - "automation 라벨이 붙은 이슈를 triage → clarification → work → publish 4단계로 자동 해결하는 상태 머신 기반 파이프라인을 설계했습니다."

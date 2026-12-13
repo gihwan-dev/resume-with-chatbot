@@ -4,6 +4,7 @@ title: "프론트엔드 개발 생산성 및 진단 구조 개선"
 techStack: ["ExtJS", "Sencha", "React", "TypeScript", "Vite", "MSW", "Oracle", "Docker", "WebSocket", "Node.js", "Fastify", "Playwright"]
 dateStart: 2025-02-01
 priority: 4
+variants: ["ai-agent"]
 summary: "레거시 ExtJS 코드베이스와 차세대 제품 개발 흐름에서 수동 추적·환경 준비·페이지 제작 검증을 정리하고, 로컬 풀스택 실행 흐름과 페이지 검증 하네스를 공용화해 반복 확인 지점을 코드와 테스트로 고정했습니다."
 accomplishments:
   - "`mfo_v5_starter`에 레포·서브모듈·환경 감지·`config.json` 생성·실행 절차를 중앙화하고, PJS/RTS/Colima/Jetty 호환성 이슈를 코드로 고정해 레거시 개발 환경을 `pnpm run dev` 중심의 재현 가능한 로컬 풀스택 흐름으로 정리했습니다."

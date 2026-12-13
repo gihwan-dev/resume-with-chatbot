@@ -3,7 +3,7 @@
   "name": "최기환",
   "label": "성능·아키텍처 Frontend Engineer",
   "email": "rlghks3004@gmail.com",
-  "summary": "- 300대 인스턴스 실시간 폴링 환경에서 드래그 30틱 기준 위젯 누적 리렌더를 150회에서 5회로 줄였습니다. `useBufferedSnapshot`, `useFrozenLayout`, `startTransition`으로 인터랙션 중 데이터와 레이아웃 갱신 경계를 분리했습니다.\n- 팀 전체가 사용하는 공용 데이터 그리드를 처음부터 설계·운영했습니다. table 태그 구조의 레이아웃 한계를 div 기반 헤드리스 구조로 재설계하고, 행 가상화·이벤트 위임·`React.memo` 적용으로 CPU 피크 58%→28%, JS 힙 138MB→98MB 개선을 측정했습니다.\n- 레거시 ExtJS 코드베이스에서 비동기 타이밍 오류, this 바인딩 깨짐 등 코어 JavaScript 레벨 이슈를 직접 파고들어 해결한 디버깅 역량을 갖추고 있습니다.",
+  "summary": "- 사내 React 그리드 라이브러리 exem-table을 맡아 API와 상태 소유권을 정리하고 TanStack Table v9로 전환했습니다. 10,000행·8컬럼에서 검색어 입력 시 누적 React 렌더 시간을 1,927ms에서 61ms로 줄였습니다(5회 측정 중앙값).\n- MaxGauge 레거시 제품군 5종의 프론트엔드를 혼자 맡아 고객 요청 분석부터 패키징까지 담당하며, AI 하네스·인수 테스트·버전 규칙으로 유지보수 절차를 정리했습니다.\n- 별도 기획자와 디자이너 없이 통합 인스턴스 모니터링 대시보드를 기획·디자인·개발하고, 고객사별 브랜치를 설정 기반 공통 제품으로 합쳐 공통 수정 전파 작업을 없앴습니다.",
   "url": "https://resume-with-ai.gihwan-dev.com",
   "profiles": [
     {
